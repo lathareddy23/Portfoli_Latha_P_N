@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LATHA P N | Python Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- =============================================
+       NAVIGATION BAR
+       Fixed at top; links scroll to each section
+  ============================================= -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-text">PN</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <!-- Hamburger icon for mobile (CSS-only toggle trick) -->
+    <label class="hamburger" for="nav-toggle">
+      <span></span><span></span><span></span>
+    </label>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox"/>
+    <!-- Mobile dropdown menu -->
+    <ul class="nav-mobile">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- =============================================
+       SECTION 1: HOME / HERO
+       Your name, title, short intro, CTA button
+  ============================================= -->
+  <section id="home" class="hero">
+
+    <!-- Animated background grid lines (CSS only) -->
+    <div class="grid-overlay"></div>
+
+    <!-- Floating circuit-style decorative blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="hero-content">
+      <!-- Typing label above name -->
+      <span class="hero-label">👋 Hello, World! I'm</span>
+
+      <h1 class="hero-name"> LATHA PN</h1>
+      <div class="hero-title-wrapper">
+        <span class="hero-title-static">Aspiring </span>
+        <!-- CSS animated role switcher -->
+        <span class="hero-roles">
+          <span class="role">Python Full Stack Developer</span>
+          <span class="role">Frontend develper</span>
+          <span class="role">Problem Solver</span>
+        </span>
+      </div>
+
+      <!-- about myself -->
+      <p class="hero-bio">
+        I build <strong>scalable web applications</strong> using Python, HTML, CSS &amp; React —
+        bridging the gap between electronics engineering and modern software development.
+      </p>
+
+      <!-- Call-to-action buttons -->
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="Latha_pn_resume.pdf" class="btn btn-outline" target="_blank">Download CV</a>
+      </div>
+
+      <!-- Social links row -->
+      <div class="hero-socials">
+        <a href="https://github.com/lathareddy23" target="_blank" class="social-link" title="GitHub">
+          <!-- GitHub SVG icon -->
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 5.4 18.3 5.7 18.3 5.7c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6C20.2 21.4 23.5 17.1 23.5 12 23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/latha-p-n-67b83a2ab" target="_blank" class="social-link" title="LinkedIn">
+          <!-- LinkedIn SVG icon -->
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.24 2.36 4.24 5.42v6.32zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM3.56 20.45h3.55V9H3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="https://lathapnreddy@gmail.com" class="social-link" title="Email">
+          <!-- Email SVG icon -->
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero right-side decorative terminal card -->
+    <div class="hero-terminal">
+      <div class="terminal-bar">
+        <span class="t-dot red"></span>
+        <span class="t-dot yellow"></span>
+        <span class="t-dot green"></span>
+        <span class="t-title">portfolio.py</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="t-comment"># About me in code 😄</span></p>
+        <p><span class="t-kw">class</span> <span class="t-class">Developer</span>:</p>
+        <p class="t-indent"><span class="t-kw">def</span> <span class="t-fn">__init__</span>(self):</p>
+        <p class="t-indent2">self.name <span class="t-op">=</span> <span class="t-str">"LATHA"</span></p>
+        <p class="t-indent2">self.degree <span class="t-op">=</span> <span class="t-str">"ECE"</span></p>
+        <p class="t-indent2">self.stack <span class="t-op">=</span> [</p>
+        <p class="t-indent3"><span class="t-str">"Python"</span>, <span class="t-str">"Django"</span>,</p>
+        <p class="t-indent3"><span class="t-str">"React"</span>, <span class="t-str">"SQL"</span></p>
+        <p class="t-indent2">]</p>
+        <p class="t-indent2">self.open_to_work <span class="t-op">=</span> <span class="t-bool">True</span></p>
+        <p>&nbsp;</p>
+        <p class="t-indent"><span class="t-kw">def</span> <span class="t-fn">hire_me</span>(self):</p>
+        <p class="t-indent2"><span class="t-kw">return</span> <span class="t-str">"Let's build something! 🚀"</span></p>
+        <p>&nbsp;</p>
+        <p><span class="t-comment"># Running...</span></p>
+        <p><span class="t-str">"Let's build something! 🚀"</span> <span class="t-cursor">█</span></p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION 2: ABOUT ME
+       Your summary, education, interests
+  ============================================= -->
+  <section id="about" class="about">
+    <div class="section-header">
+      <span class="section-tag">****</span>
+      <h2 class="section-title">About Me</h2>
+    </div>
+
+    <div class="about-grid">
+
+      <!-- Left: avatar / photo placeholder -->
+      <div class="about-avatar-wrap">
+        <div class="about-avatar">
+               <img src="lathaphoto1.jpeg" alt="LATHA" />
+        </div>
+        <!-- Decorative floating badges -->
+        <div class="badge badge-ecr">BE  ECE  🎓</div>
+        <div class="badge badge-py">Python 🐍</div>
+        <div class="badge badge-fs">Full Stack 💻</div>
+      </div>
+
+      <!-- Right: text content -->
+      <div class="about-text">
+
+        <!-- ✏️ CONTENT TO WRITE -->
+        <p class="about-intro">
+          Python fullstack developer with a deep passion for building robust web applications using Python.
+          My engineering background gives me a unique edge — I understand both the hardware layer
+          and the software stack.
+        </p>
+        <p class="about-body">
+          Over the past two years, I've honed my skills in <strong>Django, python,html, css, javascript, React,</strong>
+          and <strong>SQL</strong>, building projects that range from IoT dashboards to
+          full-stack e-commerce platforms. I love clean code, open-source contributions, and turning
+          complex problems into simple, elegant solutions.
+        </p>
+
+        <!-- Quick info cards -->
+        <div class="about-facts">
+          <!-- ✏️ Update each fact with your real info -->
+          <div class="fact-card">
+            <span class="fact-icon">🎓</span>
+            <div>
+              <strong>B.E. in ECE</strong>
+              <span>2021 – 2025</span>
+            </div>
+          </div>
+          <div class="fact-card">
+            <span class="fact-icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <span>Bengaluru, India</span>
+            </div>
+          </div>
+          <div class="fact-card">
+            <span class="fact-icon">💼</span>
+            <div>
+              <strong>Open to Work</strong>
+              <span>Full-time / Internship</span>
+            </div>
+          </div>
+          <div class="fact-card">
+            <span class="fact-icon">🌐</span>
+            <div>
+              <strong>Languages</strong>
+              <span>English, kannada, telugu</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary" style="margin-top:2rem;">Let's Connect →</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION 3: SKILLS
+       Animated CSS progress bars per skill
+  ============================================= -->
+  <section id="skills" class="skills">
+    <div class="section-header">
+      <span class="section-tag">****</span>
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- --- Column 1: Languages & Frameworks --- -->
+      <div class="skill-category">
+        <h3 class="skill-cat-title">⚙️ Languages &amp; Frameworks</h3>
+
+        <!-- Each skill bar: label + percentage (change % to your level) -->
+        <div class="skill-item">
+          <div class="skill-label"><span>Python</span><span>90%</span></div>
+          <!-- The --w CSS variable drives the bar animation width -->
+          <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>Django</span><span>82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>JavaScript</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>React.js</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>HTML</span><span>88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>CSS</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+        </div>
+      </div>
+
+      <!-- --- Column 2: Tools & Databases --- -->
+      <div class="skill-category">
+        <h3 class="skill-cat-title">🛠️ Tools &amp; Databases</h3>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>SQL</span><span>88%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>Git </span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>Github</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>Arduino</span><span>83%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:83%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span>ESP32</span><span>72%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div>
+        </div>
+
+        <div class="skill-item">
+          <div class="skill-label"><span> Raspberry Pi</span><span>68%</span></div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:68%"></div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Tech badge cloud -->
+    <div class="tech-badges">
+      <!-- ✏️ Add/remove badges to match your actual tech stack -->
+      <span class="tech-badge">Python</span>
+      <span class="tech-badge">Django</span>
+      <span class="tech-badge">React</span>
+      <span class="tech-badge">CSS</span>
+      <span class="tech-badge">SQL</span>
+      <span class="tech-badge">HTML</span>
+      <span class="tech-badge">Git</span>
+      <span class="tech-badge">Github</span>
+      <span class="tech-badge">Arduino</span>
+      <span class="tech-badge">ESP32</span>
+      <span class="tech-badge">FULLSTACK</span>
+      <span class="tech-badge">VS Code</span>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION 4: PROJECTS
+       Cards with image, tags, title, desc, links
+  ============================================= -->
+  <section id="projects" class="projects">
+    <div class="section-header">
+      <span class="section-tag">****</span>
+      <h2 class="section-title">Featured Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- -----------------------------------------------
+           PROJECT CARD 1
+      ----------------------------------------------- -->
+      <div class="project-card">
+        <div class="project-img">
+          <div>
+            <img src="SIRwesite.png" alt="website image">
+            <span>🌐</span>
+            <span>SOUTH INDIAN RECIPES WEBSITE</span>
+          </div>
+          <div class="project-overlay">
+            <a href="https://lathareddy23.github.io/Food-Recipes/home..html" class="overlay-btn" target="_blank">View →</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+          <!--  project name -->
+          <h3 class="project-title">SOUTH INDIAN RECIPES WEBSITE</h3>
+          <!-- what it does, what you built, impact -->
+          <p class="project-desc">
+            A South Indian recipes website showcases traditional dishes from regions like Karnataka, Tamil Nadu, Kerala, Andhra Pradesh.
+            It includes popular foods such as Dosa, Idli, and Sambar with step-by-step cooking instructions.
+            The website provides ingredients, preparation methods, and images for each recipe.
+            It is usually divided into categories like breakfast, lunch, snacks, and sweets.
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/lathareddy23/Food-Recipes.git" class="project-link" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 5.4 18.3 5.7 18.3 5.7c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6C20.2 21.4 23.5 17.1 23.5 12 23.5 5.7 18.3.5 12 .5z"/></svg>
+              Code
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT CARD 2 -->
+      <div class="project-card">
+        <div class="project-img">
+          <div>
+            <img src="del1.png" alt="website image">
+            <span>🌐</span>
+            <span>DIGITAL ELECTRONICS LAN PROJECT</span>
+          </div>
+          <div class="project-overlay">
+            <a href="https://lathareddy23.github.io/Digital_Electronics_Lab/index.html" class="overlay-btn" target="_blank">View →</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JAVASRIPT</span>
+            <span class="tag">GIT AND GITHUB</span>
+          </div>
+          <h3 class="project-title">DIGITAL ELECTRONICS LAN PROJECT</h3>
+          <p class="project-desc">
+            DEIL (Digital Electronics Interactive Learning) was built to make digital electronics concepts simple and easy to understand.
+            It provides clear explanations of topics like logic gates, flip-flops, and counters.
+            The project includes interactive features such as real-time simulators and visual representations.
+            Users can experiment with inputs and instantly see outputs, improving practical understanding.
+          </p>
+          <div class="project-links">
+            <a href="https://github.com/lathareddy23/Digital_Electronics_Lab.git" class="project-link" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.3 5.4 18.3 5.7 18.3 5.7c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6C20.2 21.4 23.5 17.1 23.5 12 23.5 5.7 18.3.5 12 .5z"/></svg>
+              Code
+            </a>
+          </div>
+        </div>
+      </div>
+      
+  </section>
+
+
+  <!-- =============================================
+       SECTION 5: CONTACT
+       Simple contact info + mailto form (CSS only)
+  ============================================= -->
+  <section id="contact" class="contact">
+    <div class="section-header">
+      <span class="section-tag">****</span>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+
+    <p class="contact-intro">
+      I'm actively looking for <strong>internship</strong> and <strong>full-time opportunities</strong>.
+      Whether you have a project, a question, or just want to say hi — my inbox is always open! 👇
+    </p>
+
+    <div class="contact-grid">
+
+      <!-- Contact info cards -->
+      <div class="contact-info">
+
+        <a href="https://lathapnreddy@gmail.com" class="contact-card">
+          <div class="contact-icon">📧</div>
+          <div>
+            <strong>Email</strong>
+            <span>lathapnreddy@gmail.com</span>
+          </div>
+        </a>
+
+        <a href="https://linkedin.com/in/latha-p-n-67b83a2ab" target="_blank" class="contact-card">
+          <div class="contact-icon">💼</div>
+          <div>
+            <strong>LinkedIn</strong>
+            <span>https://linkedin.com/in/latha-p-n-67b83a2ab</span>
+          </div>
+        </a>
+
+        <a href="https://github.com/lathareddy23" target="_blank" class="contact-card">
+          <div class="contact-icon">🐙</div>
+          <div>
+            <strong>GitHub</strong>
+            <span>https://github.com/lathareddy23</span>
+          </div>
+        </a>
+
+        <a href="tel:+919353386774" class="contact-card">
+          <div class="contact-icon">📱</div>
+          <div>
+            <strong>Phone</strong>
+            <span>+91 9353386774</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- CTA card -->
+      <div class="contact-cta-card">
+        <div class="cta-glow"></div>
+        <h3>Open to Opportunities 🚀</h3>
+        <p>
+          Currently seeking roles as a <strong>Python Developer</strong>,
+          <strong>Full Stack Developer</strong>, or <strong>Backend Engineer</strong>.
+        </p>
+        <a href="https://lathapnreddy@gmail.com" class="btn btn-primary">
+          Say Hello 👋
+        </a>
+
+        <a href="Latha_pn_Resume.pdf" class="btn btn-outline" target="_blank">
+          Download Resume
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer class="footer">
+    <p>
+      Designed &amp; Built by <strong>LATHA P N</strong> &nbsp;|&nbsp;
+      <a href="https://github.com/lathareddy23" target="_blank">GitHub</a>
+    </p>
+    <p class="footer-sub">© 2025 LATHA P N. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
